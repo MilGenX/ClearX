@@ -208,8 +208,9 @@ release needs.
 ├── benchmarks/           measurement scripts and recorded results (see benchmarks/README.md)
 ├── bin/clearx            the `clearx` command
 ├── config/               clearx.conf defaults, local-settings example, LaunchAgent templates
-├── docs/                 reference, measurements, distribution notes, screenshots
-├── src/                  clearx.py (the service and CLI), maint.py (maintenance and checks)
+├── docs/                 HANDOFF.md (start here), reference, measurements, distribution notes, screenshots
+├── gpu/                  optional GPU governor tool (Swift package) and helpers
+├── src/                  clearx.py (service and CLI), maint.py (maintenance), health.py, keeper.py (disk keeper), notes.py
 ├── tests/                unit tests on a simulated Mac, plus stress tools for live self-tests
 ├── install.sh
 └── uninstall.sh

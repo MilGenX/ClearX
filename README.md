@@ -2,7 +2,6 @@
 
 # ClearX
 
-[![tests](https://github.com/MilGenX/ClearX/actions/workflows/test.yml/badge.svg)](https://github.com/MilGenX/ClearX/actions/workflows/test.yml)
 ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-black)
 ![Intel and Apple silicon](https://img.shields.io/badge/Intel%20%7C%20Apple%20silicon-supported-black)
 ![License: MIT](https://img.shields.io/badge/license-MIT-7CF5C4)

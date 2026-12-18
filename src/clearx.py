@@ -385,9 +385,18 @@ def stop_throttle(pid, st, why):
 
 
 # ---------- helpers ----------
+_GLOB_RE = {}
+
+
 def matches(name, patterns):
     n = name.lower()
-    return any(fnmatch.fnmatch(n, g.lower()) for g in patterns)
+    for g in patterns:
+        r = _GLOB_RE.get(g)
+        if r is None:
+            r = _GLOB_RE[g] = re.compile(fnmatch.translate(g.lower())).match
+        if r(n):
+            return True
+    return False
 
 
 def protected_set(conf):
